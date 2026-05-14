@@ -1,0 +1,15 @@
+
+.card{
+    height: 400px;
+    width: 300px;
+    background-color: black;
+    box-shadow: 5px 10px 5px wheat;
+    color: rgb(226, 16, 16);
+    display: flexbox;
+}
+.card img{
+    width: 100%;
+    height: 50%;
+    border-radius: 50px;
+    
+}

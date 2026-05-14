@@ -1,0 +1,108 @@
+/* body{
+    margin-top: 290px;
+    margin-left: 30%;
+    background-color: bisque;
+   
+    
+}
+.card
+
+{
+    height: 240px;
+    width: 190px;
+    background-color:rgb(99, 14, 110);
+    color: beige;
+    padding: 10px;
+    border-radius: 30px;
+    position: relative;
+  
+}
+.btn
+{
+        border-radius: 20px;
+        width: 50px;
+        position: absolute;
+        right: 10px;
+        bottom: 9px;
+        margin-right: 9px;
+        background-color: coral;
+        color: rgb(2, 1, 1);
+        font-weight: 500;
+        padding: 4px;
+        cursor: pointer;
+        font-family: Verdana, Geneva, Tahoma, sans-serif ;
+
+}
+.rate
+{
+    font-size: 15px;
+}
+.description
+{
+    padding: 0%;
+    margin-top: 2px;
+     bottom: 10px;
+
+    
+}
+
+.logo
+{
+    position: absolute;
+    bottom: -4%;
+    padding-left: 30px;
+
+}
+
+
+.card1 .logo  /* nike
+{
+   
+    right: 38% ;
+    position: absolute;
+
+}
+
+.card2 .logo  /*google
+{
+    right: 11vh;
+}
+
+.card3 .logo   /*amazon
+{
+    right: 35%;
+}
+.card2 img{
+    position: absolute;
+    height: 25px;
+    width: 25px;
+    bottom: 26.5%;
+    right: 49.8rem;   
+    
+}
+.card1 img
+{
+    position: absolute;
+    height: 70px;
+    width: 70px;
+    bottom: 23%;
+    right: 61.3rem;
+   
+}
+.card3 img
+{
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    bottom: 11.5rem;
+    right: 35rem;
+}
+.card4 img
+{
+    position: absolute;
+    right: 56rem;
+    height: 40px;
+    width: 40px;
+} */
+
+

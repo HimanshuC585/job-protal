@@ -1,0 +1,239 @@
+body
+{
+    text-align: center;
+    background-color: chocolate;
+   
+}
+.card11
+{
+   margin-top: 20%;
+   
+ 
+}
+h1
+{
+    font-size: 60px;
+    color: rgb(11, 4, 4);
+    
+}
+
+.INC
+{
+    font-size: larger;
+    margin-right: 10px;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    font-style: italic;
+}
+.RST
+{
+    font-size: larger;
+    font-style: italic;
+    margin-right: 10px;
+    border-radius: 20px;
+    padding: 10px;
+     background-color: black;
+   color: white;
+}
+.DEC
+{
+    font-size: larger;
+    font-style: italic;
+    margin-right: 10px;
+    border-radius: 20px;
+    padding: 10px;
+     background-color: black;
+    color: white;
+}
+.hello
+{
+    background-color: blue;
+}
+
+
+
+
+/* import React from 'react'
+import { RiAppleFill, RiFontSansSerif } from '@remixicon/react'
+import { RiMapPinLine } from '@remixicon/react'
+import { RiCalendarLine } from '@remixicon/react'
+import { RiRefund2Line } from '@remixicon/react'
+import { RiPresentationFill } from '@remixicon/react'
+import {RiSearchLine } from '@remixicon/react'
+import JobCard from './JobCard'
+// import Jobcard from './Jobprofileproject/Jobcard'
+const Project2 = () => {
+  return (
+    <div style={{justifyContent:'space-evenly', display:'flex'}}>
+        {/* leftside */}
+        <div style={{width:'25%',height:'900px', padding:'20px', boxSizing:'revert-layer', backgroundColor:'lightgrey',marginTop:'-3px',marginLeft:'0px'}}>
+           <h1 style={{fontSize:' 40px', }}>FILTER</h1>
+           <hr style={{ borderColor: 'black', maxWidth: '28' }}></hr>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', marginTop: '20px' }}>
+            <h3 style={{ fontSize:"20px", fontWeight: '400' }}>JOB LOCATION</h3>
+            <input type='text ' style={{ width: '80%', height: '30px', borderRadius: '30px', padding: '5px', fontSize: '16px', background: 'black',paddingLeft: '16px' ,color: 'white', fontWeight: '100'}} placeholder='ENTER THE LOCATION' />  
+        </div>
+      <div>
+        <h3 style={{ marginTop: '20px' ,fontSize:"20px", fontWeight: '400'  }}>JOB POSITION</h3>
+        <div  style={{fontSize:'19px'}}>
+          <input type="checkbox" id="checkbox1" style={{  width:'20px',height: '20px', accentColor: 'green'}} name="checkbox1" value="option1" />
+          <label for="checkbox1" style={{ marginLeft: '10px' }}>Onsite</label>
+          <input type="checkbox"  style={{ marginLeft: '10px', width:'20px',height: '20px', accentColor: 'green'}} id="checkbox2" name="checkbox2" value="option2" />
+          <label for="checkbox2" style={{ marginLeft: '10px' }}>Remote</label><br />
+          <input type="checkbox" id="checkbox3" name="checkbox3" style={{  width:'20px',height: '20px', accentColor: 'green'}} value="option3" />
+          <label for="checkbox3" style={{ marginLeft: '10px' }}>Hybrid</label><br />
+        </div>
+       </div>
+        
+        <div style={{marginTop:'30px'}}>
+          <h2 style={{ marginTop: '20px',fontSize:"20px", fontWeight: '400' }}>JOB TYPE</h2>
+            <div style={{fontSize:'19px'}}>
+              <input type="checkbox" style={{fontSize:'4%',  width:'20px',height: '20px', accentColor: 'green'}} id="ft" name="checkbox1" value="option1" />
+              <label for="ft" style={{ marginLeft: '10px' }}>Full-Time</label>
+              <input type="checkbox"  style={{ marginLeft: '17px', width:'20px',height: '20px', accentColor: 'green'}} id="pt" name="checkbox2" value="option2" />
+              <label for="pt" style={{ marginLeft: '10px' }}>Part-Time</label><br />
+              <input type="checkbox" id="freelancer" name="checkbox3" style={{  width:'20px',height: '20px', accentColor: 'green'}} value="option3" />
+              <label for="freelancer" style={{ marginLeft: '10px' }}>Freelancer</label>
+              <input type="checkbox" id="contract" style={{ marginLeft: '10px'  , width:'20px',height: '20px', accentColor: 'green'}} name="checkbox4" value="option4" />
+              <label for="contract" style={{ marginLeft: '10px' }}>Contract</label><br />
+            </div>
+        </div>  
+
+        <div style={{marginTop:'30px'}}> 
+          <h2 style={{ marginTop: '20px',fontSize:"20px", fontWeight: '400' }}>SALARY RANGE</h2>
+          <div style={{fontSize:'19px', marginTop: '16px'}}>
+            <input type="radio" id="111" name="salaryRange" style={{ width:'20px',height: '20px', accentColor: 'green'}} value="option1" />
+            <label for="111" style={{ marginLeft: '10px' }}>0-3 LPA</label>
+            <input type="radio"  style={{ marginLeft: '34px', width:'20px',height: '20px', accentColor: 'green'}} id="slkdjb" name="salaryRange" value="option2" />
+            <label for="slkdjb" style={{ marginLeft: '10px' }}>3-6 LPA</label><br />
+            <input type="radio" id="kdbwl" name="salaryRange" style={{ width:'20px',height: '20px', accentColor: 'green'}} value="option3" />
+            <label for="kdbwl" style={{ marginLeft: '10px' }}>6-10 LPA</label>
+            <input type="radio" id="dbw" style={{ marginLeft: '25px', width:'20px',height: '20px', accentColor: 'green'}} name="salaryRange" value="option4" />
+            <label for="dbw" style={{ marginLeft: '10px',width:'20px',height: '20px' }}>10-15 LPA</label><br />
+            <input type="radio" id="wdkh" style={{ marginLeft: '1px',width:'20px',height: '20px', accentColor: 'green' }} name="salaryRange" value="option5" />
+            <label for="wdkh" style={{ marginLeft: '10px' }}>15-25 LPA</label>
+            <input type="radio" id="hid" style={{ marginLeft: '15px', width:'20px',height: '20px',  accentColor: 'green'}} name="salaryRange" value="option6" />
+            <label for="hid" style={{ marginLeft: '10px',width:'20px',height: '20px' }}>25 LPA & above</label><br />
+          </div>
+
+        </div>  
+
+        <div style={{marginTop:'30px'}}>
+          <h2 style={{ marginTop: '20px',fontSize:"20px", fontWeight: '400' }}>JOB FUNCTION</h2>
+          <div style={{fontSize:'19px', marginTop: '16px'}}>
+            <input type="checkbox" id="SD" style={{  width:'20px',height: '20px', accentColor: 'green'}} name="checkbox1" value="option1" />
+            <label for="SD" style={{ marginLeft: '10px' }}>Full Stack Development</label><br />
+            <input type="checkbox"  style={{  width:'20px',height: '20px', accentColor: 'green'}} id="DS" name="checkbox2" value="option2" />
+            <label for="DS" style={{ marginLeft: '10px' }}>Backend Development</label><br />
+            <input type="checkbox" id="PM" name="checkbox3" style={{  width:'20px',height: '20px', accentColor: 'green'}} value="option3" />
+            <label for="PM" style={{ marginLeft: '10px' }}>Frontend Development</label><br />
+            <input type="checkbox" id="PM2" style={{ width:'20px',height: '20px', accentColor: 'green'}} name="checkbox4" value="option4" />
+            <label for="PM2" style={{ marginLeft: '10px' }}>Product Designer</label><br />
+            <input type="checkbox" id="Design" style={{   width:'20px',height: '20px', accentColor: 'green'}} name="checkbox5" value="option5" />
+            <label for="Design" style={{ marginLeft: '10px' }}>Web Designer</label><br />
+            <input type="checkbox" id="Marketing" style={{  width:'20px',height: '20px', accentColor: 'green'}} name="checkbox6" value="option6" />
+            <label for="Marketing" style={{ marginLeft: '10px' }}>UI/UX Designer</label><br />
+          </div>
+      
+            </div>
+        </div>
+
+        {/* center */}
+              
+                
+                      <div style={{padding:'20px', boxSizing:'revert-layer', backgroundColor:'white',marginTop:'-3px',width:'50%', marginLeft:'23px'}}>
+                          <div className='h-50 w-170 p-3.5 text-4xl font-bold bg-green-300 rounded-3xl'>
+                              <p> Discover your ideal career right here!</p>
+                              <p>Explore your options and find the perfect fit for you.</p>
+                              <input type='text'
+                              className="bg-green-700 text-white font-bold py-2 px-4 w-150 h-11 mt-2 rounded-4xl cursor-pointer text-2xl justify-center relative "  placeholder="Search Jobs....."/>
+                              
+                              <RiSearchLine className='absolute right-130 top-61' />
+                          </div>
+                          &nbsp;
+              
+                          <div>
+                              <JobCard
+                              
+                              />
+                          </div>
+              
+                      </div>    
+                  
+              
+              
+              
+              
+
+        {/* rightside */}
+        <div style={{width:'25%',padding:'20px', backgroundColor:'lightgrey', height: '900px',marginTop:'-3px',marginRight:'-1px'}}>
+           <div>
+                 <RiAppleFill style={{ display:'inline',width: '70px', height: '70px', borderRadius: '50%', position:'relative',right:'-6%'  }} />
+                 <p style={{position:'absolute', top:'110px',right:'8%',fontFamily:'-apple-system', fontSize:'19px'}}>Product Designer</p>
+                <a href='https://www.apple.com/' style={{color:'darkblue' ,paddingTop:'10px',top:'18%', right:'14%',position:'absolute'}}>Apple</a>
+           </div>
+
+            <div style={{position:'relative' }}>
+                <RiMapPinLine style={{ position: 'absolute', top: '40px', right: '93%' }}/>
+                <p style={{position:'absolute', right:'66%',top:'2.5rem',fontWeight:'500'}}>Job Location</p>
+                <p style={{position:'absolute', right:'73%',top:'4rem',  borderRadius:'20px',  fontWeight:'400',padding:'2px 4px',fontSize:'14px'}}>PUNE,IND</p>
+
+                <RiPresentationFill style={{ position: 'absolute', top: '40px', right: '45%' }}/>
+                <p style={{position:'absolute', right:'18%',top:'2.5rem',fontWeight:'500'}}>Job Position</p>
+                <p style={{position:'absolute', right:'28%',top:'4rem'}}>Onsite</p>
+
+                <RiCalendarLine style={{ position: 'absolute', top: '100px', right: '93%' }}/>
+                <p style={{position:'absolute', right:'73%',top:'6rem',fontWeight:'500'}}>Job Type</p>
+                <p style={{position:'absolute', right:'74%',top:'7.6rem'}}>Part-time</p>
+
+                <RiRefund2Line style={{ position: 'absolute', top: '100px', right: '44%' }}/>
+                <p style={{position:'absolute', right:'28%',top:'6rem',fontWeight:'500'}}>Salary</p>
+                <p style={{position:'absolute', right:'23%',top:'7.6rem'}}>₹ 10-15 lpa</p>
+
+                <br></br>
+
+                <div style={{position:'relative'}}>
+                <p style={{position:'absolute ', top:'9rem',right:'60%', fontWeight:'600'}}>Posted 4 days ago</p>
+                <button style={{ position: 'absolute', top: '11.5rem', right: '60%',width:'40%', padding: '8px', backgroundColor: '#90EE90', color: '#fff', border: 'none', borderRadius: '17px', cursor: 'pointer' , color:'black' ,fontWeight:'400'}}>Apply Now</button>
+                </div>
+                <hr style={{ position: 'absolute', top: '17rem',width:'98%', height:'.5px', right:'2%', backgroundColor:'black'}}></hr>
+            </div>
+
+            <div style={{position:'relative'}}>
+                <div style={{position:'absolute', top:'16rem',right:'0%'}}>
+                     <h2 style={{padding:'3px',fontWeight:'600'}}>Description</h2>
+                    <p>We are looking for a creative and detail-oriented Product Designer to join our team. You will be responsible for designing user-centered digital experiences, from concept to final implementation. This includes researching user needs, 
+                    creating wireframes and prototypes, and collaborating closely with developers and stakeholders.</p>
+                </div>
+            </div>
+
+            <div style={{position:'relative'}}>
+                <div style={{position:'absolute',top:'29.6rem',right:'0', width:'100%'}}>
+                    <h2 style={{padding:'3px',fontWeight:'600'}}>Responsibilities</h2>
+                    <ul style={{width:'100%',listStyleType:'disc', marginLeft:'20px'}}>
+                        <li>Design user-centered digital experiences</li>
+                        <li>Create wireframes and prototypes</li>
+                        <li>Collaborate with developers and stakeholders</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style={{position:'relative'}}>
+                <div style={{position:'absolute',top:'37rem',right:'0'}}>
+                    <h2 style={{padding:'3px',fontWeight:'600'}}>Requirements</h2>
+                    <ul style={{width:'90%',listStyleType:'disc', marginLeft:'20px'}}>
+                        <li>Bachelor's degree in Design, Human-Computer Interaction, or a related field.</li>
+                        <li>Proven experience as a Product Designer or similar role.</li>
+                        <li>Strong portfolio showcasing user-centered design solutions.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+  )
+}
+
+export default Project2 */
